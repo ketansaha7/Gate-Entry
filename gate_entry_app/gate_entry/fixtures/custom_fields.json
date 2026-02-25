@@ -1,0 +1,84 @@
+[
+  {
+    "doctype": "Custom Field",
+    "dt": "Purchase Receipt",
+    "label": "Gate Entry Details",
+    "fieldname": "custom_gate_entry_section",
+    "fieldtype": "Section Break",
+    "insert_after": "supplier_address",
+    "module": "Gate Entry",
+    "collapsible": 1
+  },
+  {
+    "doctype": "Custom Field",
+    "dt": "Purchase Receipt",
+    "label": "Gate Entry",
+    "fieldname": "custom_gate_entry",
+    "fieldtype": "Link",
+    "options": "Gate Entry",
+    "insert_after": "custom_gate_entry_section",
+    "module": "Gate Entry",
+    "read_only": 1,
+    "in_list_view": 0,
+    "in_standard_filter": 1
+  },
+  {
+    "doctype": "Custom Field",
+    "dt": "Purchase Receipt",
+    "label": "Vehicle Number",
+    "fieldname": "custom_vehicle_number",
+    "fieldtype": "Data",
+    "insert_after": "custom_gate_entry",
+    "module": "Gate Entry",
+    "read_only": 1
+  },
+  {
+    "doctype": "Custom Field",
+    "dt": "Purchase Receipt",
+    "label": "Driver Name",
+    "fieldname": "custom_driver_name",
+    "fieldtype": "Data",
+    "insert_after": "custom_vehicle_number",
+    "module": "Gate Entry",
+    "read_only": 1
+  },
+  {
+    "doctype": "Custom Field",
+    "dt": "Purchase Receipt",
+    "label": "LR Number",
+    "fieldname": "custom_lr_number",
+    "fieldtype": "Data",
+    "insert_after": "custom_driver_name",
+    "module": "Gate Entry",
+    "read_only": 1
+  },
+  {
+    "doctype": "Custom Field",
+    "dt": "Purchase Receipt",
+    "label": "Column Break",
+    "fieldname": "custom_gate_cb",
+    "fieldtype": "Column Break",
+    "insert_after": "custom_lr_number",
+    "module": "Gate Entry"
+  },
+  {
+    "doctype": "Custom Field",
+    "dt": "Purchase Receipt",
+    "label": "Gate In Time",
+    "fieldname": "custom_gate_in_time",
+    "fieldtype": "Datetime",
+    "insert_after": "custom_gate_cb",
+    "module": "Gate Entry",
+    "read_only": 1
+  },
+  {
+    "doctype": "Custom Field",
+    "dt": "Purchase Receipt",
+    "label": "Gate Out Time",
+    "fieldname": "custom_gate_out_time",
+    "fieldtype": "Datetime",
+    "insert_after": "custom_gate_in_time",
+    "module": "Gate Entry",
+    "read_only": 1
+  }
+]
